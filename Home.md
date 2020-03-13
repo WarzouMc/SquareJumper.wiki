@@ -1,3 +1,21 @@
+# Version : [v_a20w11s-b](https://github.com/WarzouMc/SquareJumper/commit/cafdfc516de34c4002b19194b667f8253d32307b) (alpha) :
+## Come at : 13/03/20 21:20
+### Update note :
+* **Work in progress** :
+1. Collision, someone bug want a fix
+2. Collision body method (no `def`)
+
+* **Add** :
+1. Collision method (no `def`)
+
+* **Forecast** (for the v_a20w12s-a/b ?):
+1. Block pop bug for collision functioning
+2. Player jump
+3. Terrain `y` management
+
+* **Bug fix** :
+1. Collision not found when player go down : fix
+
 # Version : [v_a20w11s-a](https://github.com/WarzouMc/SquareJumper/commit/95eb110648a55010e4f38dca1fe947f2f2f9a865) (alpha) :
 ## Come at : 10/03/20 00:44
 ### Update note :
