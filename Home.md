@@ -1,3 +1,23 @@
+# Version : [v_a20w18s-a](https://github.com/WarzouMc/SquareJumper/commit/8921f46fd92c3db419ad858ca4ce20c4622e260b) (alpha) :
+## Come at : 28/04/20 23:14
+### Update note :
+* **Work in progress** :
+1. Sound by level
+
+* **Add** :
+1. Background (with parallax)
+2. Exe build
+3. Auto background reconnect
+
+* **Bug fix** :
+1. Launcher
+2. Game over
+3. Start screen
+4. Jump charge / power
+
+* **Forecast** :
+1. Bad landing on block
+
 # Version : [v_a20w14s-a](https://github.com/WarzouMc/SquareJumper/commit/71c08a2ee63dc019f89b7c58f9743991e52afa29) (alpha) :
 ## Come at : 30/03/20 20:10
 ### Update note :
@@ -8,7 +28,7 @@
 
 * **Add** :
 1. Player jump methods
-2. Jump function (polygonal function (a = 0.5 ; b = 4, c = 8) multiplied by `power` variable, and add 1 for a smooth curve)
+2. Jump function (polygonal function (a = 0.5 ; b = 4 ; c = 8) multiplied by `power` variable, and add 1 for a smooth curve)
 3. Player auto down methods
 4. Area around Player for load block
 
